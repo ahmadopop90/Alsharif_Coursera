@@ -18,13 +18,13 @@
  * 3) Printing a sorted array in ascending order>
  *
  * @author <Ahmed Alshrif>
- * @date <11/1/2025 >
+ * @date <11/1/2025>
  *
  */
 #ifndef __STATS_H__
 #define __STATS_H__
 
-/* Add Your Declarations and Function Comments here */ 
+
 #define SIZE (40)
 /**
  * @brief <print_array() will print the input array as is>

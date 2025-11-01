@@ -51,9 +51,6 @@ int main() {
   return 0;
 
 }
-/* Add other Implementation File Code Here */
-
-
 
 void print_array(unsigned char *array, unsigned char size) {
   printf("{");
