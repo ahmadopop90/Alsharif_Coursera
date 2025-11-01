@@ -106,5 +106,4 @@ int find_minimum(unsigned char *array, unsigned char size);
  */
 unsigned char* sort_array(unsigned char *array, unsigned char size);
 
-
 #endif /* __STATS_H__ */

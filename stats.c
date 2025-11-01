@@ -85,8 +85,7 @@ void print_array(unsigned char *array, unsigned char size) {
     else {
       return (float)array[size/2];
     }
-    
-     
+      
 }    
 
 float find_mean(unsigned char *array, unsigned char size) {
